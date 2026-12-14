@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: neospatial
+    name: Neospatials
     runtime: static
     buildCommand: ""
     staticPublishPath: .
